@@ -2,7 +2,7 @@
 
 The checklists and templates I use to run Upwork accounts: profile, search ranking, proposals, pricing, Job Success and retainers.
 
-Built from running 50+ accounts and closing 1,000+ contracts since 2019, while holding Top Rated Plus and 100% Job Success. Use it if you freelance on Upwork, run an agency account, or manage bidders.
+Built from running 50+ accounts and closing 1,000+ contracts since 2019, with a 100% Job Success Score. Use it if you freelance on Upwork, run an agency account, or manage bidders.
 
 ## What's inside
 
@@ -20,8 +20,8 @@ Built from running 50+ accounts and closing 1,000+ contracts since 2019, while h
 
 1. Fix the profile title and the first three lines of the overview.
 2. Run the SEO checklist once.
-3. Score every job before you bid. [upwork-job-scorer](https://github.com/abhishek-growth-dev/upwork-job-scorer) automates the first pass.
-4. Write each proposal with the framework and check it with [proposal-checker](https://github.com/abhishek-growth-dev/proposal-checker).
+3. Score every job before you bid. [upwork-job-scorer](https://github.com/abhishekbhambhana/upwork-job-scorer) automates the first pass.
+4. Write each proposal with the framework and check it with [proposal-checker](https://github.com/abhishekbhambhana/proposal-checker).
 5. Read the Job Success guide before you accept the next unclear contract.
 
 ## A note on Upwork rules
@@ -32,4 +32,4 @@ Everything here works inside Upwork's Terms of Service: no off-platform contact 
 
 [Upwork Growth Desk](https://upgrowthdesk.com) runs accounts end to end for a flat fee, with no commission. [Book a 30-minute call](https://cal.com/abhishek-bhambhana-40tn49/30-min-of-upwork-growth).
 
-CC BY 4.0. Written by [Abhishek Bhambhana](https://github.com/abhishek-growth-dev).
+CC BY 4.0. Written by [Abhishek Bhambhana](https://github.com/abhishekbhambhana).

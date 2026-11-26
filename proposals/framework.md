@@ -30,4 +30,4 @@ Five parts, 80 to 220 words. The client should finish it in under a minute.
 - Does the first line make sense only for this client?
 - Is there one number, and is it true?
 - Does it end with a question they'd want to answer?
-- Run it through [proposal-checker](https://github.com/abhishek-growth-dev/proposal-checker).
+- Run it through [proposal-checker](https://github.com/abhishekbhambhana/proposal-checker).
