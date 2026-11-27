@@ -30,6 +30,6 @@ Everything here works inside Upwork's Terms of Service: no off-platform contact 
 
 ## Want it done for you?
 
-[Upwork Growth Desk](https://upgrowthdesk.com) runs accounts end to end for a flat fee, with no commission. [Book a 30-minute call](https://cal.com/abhishek-bhambhana-40tn49/30-min-of-upwork-growth).
+[Upwork Growth Desk](https://upgrowthdesk.com) runs accounts end to end for a flat fee, with no commission. [Book a 30-minute call](https://cal.com/upgrowthdesk/upwork-growth-discussion-x-ugd).
 
 CC BY 4.0. Written by [Abhishek Bhambhana](https://github.com/abhishekbhambhana).
