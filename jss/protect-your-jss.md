@@ -1,6 +1,6 @@
 # Protect your Job Success Score
 
-Upwork does not publish the exact Job Success formula. What is clear from its help pages and from running many accounts: feedback, long-term relationships and contracts that end badly all matter, and a single bad outcome hurts most on a profile with few contracts.
+Upwork does not publish the exact Job Success formula. What is clear from its help pages and from working with many freelancers: feedback, long-term relationships and contracts that end badly all matter, and a single bad outcome hurts most on a profile with few contracts.
 
 ## Before you accept
 

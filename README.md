@@ -1,8 +1,10 @@
 # upwork-growth-toolkit
 
-The checklists and templates I use to run Upwork accounts: profile, search ranking, proposals, pricing, Job Success and retainers.
+[![links](https://github.com/abhishekbhambhana/upwork-growth-toolkit/actions/workflows/links.yml/badge.svg)](https://github.com/abhishekbhambhana/upwork-growth-toolkit/actions/workflows/links.yml) [![CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-2F6A3A)](LICENSE) [![release](https://img.shields.io/github/v/release/abhishekbhambhana/upwork-growth-toolkit?color=2F6A3A)](https://github.com/abhishekbhambhana/upwork-growth-toolkit/releases)
 
-Built from running 50+ accounts and closing 1,000+ contracts since 2019, with a 100% Job Success Score. Use it if you freelance on Upwork, run an agency account, or manage bidders.
+The checklists and templates I use with Upwork freelancers and agencies: profile, search ranking, proposals, pricing, Job Success and retainers.
+
+Built from working with 50+ freelancers and agencies since 2019 and helping win 1,000+ contracts, with a 100% Job Success Score. Use it if you freelance on Upwork, run an agency, or lead a bidding team.
 
 ## What's inside
 
@@ -28,8 +30,8 @@ Built from running 50+ accounts and closing 1,000+ contracts since 2019, with a 
 
 Everything here works inside Upwork's Terms of Service: no off-platform contact before a contract, no shared logins, no fake reviews. Upwork changes its features and does not publish its ranking or Job Success formulas, so treat the search and JSS notes as field experience, not official rules.
 
-## Want it done for you?
+## Want help with it?
 
-[Upwork Growth Desk](https://upgrowthdesk.com) runs accounts end to end for a flat fee, with no commission. [Book a 30-minute call](https://cal.com/upgrowthdesk/upwork-growth-discussion-x-ugd).
+[Upwork Growth Desk](https://upgrowthdesk.com) offers Upwork growth consulting for a flat monthly fee, with no commission. [Book a 30-minute call](https://cal.com/upgrowthdesk/upwork-growth-discussion-x-ugd).
 
 CC BY 4.0. Written by [Abhishek Bhambhana](https://github.com/abhishekbhambhana).
