@@ -14,6 +14,7 @@ Built from working with 50+ freelancers and agencies since 2019 and helping win 
 | Search | [profile/upwork-seo-checklist.md](profile/upwork-seo-checklist.md) | 20-point checklist for showing up in client searches |
 | Proposals | [proposals/framework.md](proposals/framework.md) | The structure, with a full worked example |
 | Proposals | [proposals/openers.md](proposals/openers.md) | Opening lines by situation, and the ones to stop using |
+| Interviews | [interviews/prepare-for-the-call.md](interviews/prepare-for-the-call.md) | Prep sheet, questions to ask, and answers to the hard ones |
 | Pricing | [pricing/pricing-ladder.md](pricing/pricing-ladder.md) | How to raise rates without losing the pipeline |
 | Job Success | [jss/protect-your-jss.md](jss/protect-your-jss.md) | Which contracts to avoid, close and end, and how |
 | Retainers | [retainers/convert-to-retainer.md](retainers/convert-to-retainer.md) | Turning a one-off project into monthly work |
