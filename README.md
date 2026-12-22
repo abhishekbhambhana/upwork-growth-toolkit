@@ -17,6 +17,7 @@ Built from working with 50+ freelancers and agencies since 2019 and helping win 
 | Interviews | [interviews/prepare-for-the-call.md](interviews/prepare-for-the-call.md) | Prep sheet, questions to ask, and answers to the hard ones |
 | Pricing | [pricing/pricing-ladder.md](pricing/pricing-ladder.md) | How to raise rates without losing the pipeline |
 | Job Success | [jss/protect-your-jss.md](jss/protect-your-jss.md) | Which contracts to avoid, close and end, and how |
+| Tracking | [tracking/weekly-review.md](tracking/weekly-review.md) | A 10-minute Friday review that finds the step losing you work |
 | Retainers | [retainers/convert-to-retainer.md](retainers/convert-to-retainer.md) | Turning a one-off project into monthly work |
 
 ## Start here
